@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>মরহুম রমজান আলী স্মৃতি স্মরণে ফ্রিজ এন্ড টিভি মিনিবার নাইট ফুটবল টুর্নামেন্ট</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: #0b2618;
+      color: #111111;
+      line-height: 1.6;
+      padding: 12px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #f4f7f5;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      border: 2px solid #d4af37;
+    }
+
+    .hero {
+      background: linear-gradient(160deg, #0d3b23 0%, #145a32 60%, #0a2918 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 24px 16px 28px;
+      border-bottom: 4px solid #d4af37;
+    }
+
+    .bismillah {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #f9e076;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: 1.55rem;
+      line-height: 1.38;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .intro-text {
+      font-size: 1.05rem;
+      color: #e9f7ef;
+      margin-bottom: 12px;
+    }
+
+    .badge-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #d4af37;
+      color: #0b1f13;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 7px 16px;
+      border-radius: 999px;
+    }
+
+    .badge-secondary {
+      background: #ffffff;
+      color: #0d3b23;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 6px 16px;
+      border-radius: 999px;
+    }
+
+    .section {
+      padding: 18px 14px;
+    }
+
+    .section-title {
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: #0d3b23;
+      text-align: center;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #d4af37;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      border: 1px solid #d8e2dc;
+    }
+
+    .patron-card {
+      text-align: center;
+    }
+
+    .patron-img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #d4af37;
+      margin: 0 auto 10px;
+      display: block;
+      background: #e5e7eb;
+    }
+
+    .person-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0d3b23;
+    }
+
+    .person-desc {
+      font-size: 1.02rem;
+      color: #222222;
+      margin-top: 4px;
+    }
+
+    .prizes-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .prize-card {
+      text-align: center;
+      border: 2px solid #d4af37;
+      padding: 18px 14px;
+    }
+
+    .prize-label {
+      display: inline-block;
+      background: #0d3b23;
+      color: #f9e076;
+      font-weight: 700;
+      font-size: 1.12rem;
+      padding: 5px 16px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .prize-img {
+      width: 100%;
+      max-width: 260px;
+      height: 190px;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      margin: 0 auto 14px;
+      display: block;
+    }
+
+    .donor-box {
+      padding-top: 12px;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .donor-img {
+      width: 105px;
+      height: 105px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #d4af37;
+      margin: 0 auto 8px;
+      display: block;
+      background: #e5e7eb;
+    }
+
+    .donor-tag {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #0d3b23;
+      margin-bottom: 2px;
+    }
+
+    .prize-donor {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #111111;
+    }
+
+    .fee-box {
+      background: #0d3b23;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px;
+      border-radius: 12px;
+      border: 2px solid #d4af37;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .fee-box span {
+      color: #f9e076;
+    }
+
+    .rules-box {
+      background: #ffffff;
+      color: #000000;
+      border: 2px solid #111111;
+      border-radius: 12px;
+      padding: 18px 16px;
+    }
+
+    .rules-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rules-list li {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: #000000;
+      background: #ffffff;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #d1d5db;
+      line-height: 1.55;
+    }
+
+    .rules-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #111111;
+      margin-bottom: 4px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 1rem;
+      font-family: inherit;
+      border: 1.5px solid #9ca3af;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #111111;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: #0d3b23;
+    }
+
+    .players-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 13px 16px;
+      background: #16a34a;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .submit-btn:hover {
+      background: #15803d;
+    }
+
+    .contacts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 12px 14px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+    }
+
+    .contact-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .contact-phone {
+      font-size: 0.98rem;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .call-btn {
+      display: inline-block;
+      background: #0d3b23;
+      color: #f9e076;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 8px 16px;
+      border-radius: 8px;
+    }
+
+    .footer {
+      background: #0d3b23;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 14px;
+      border-top: 4px solid #d4af37;
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+
+    @media (min-width: 560px) {
+      .prizes-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .players-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .hero h1 {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="bismillah">বিসমিল্লাহির রহমানির রাহিম</div>
+      <h1>মরহুম রমজান আলী স্মৃতি স্মরণে ফ্রিজ এন্ড টিভি মিনিবার নাইট ফুটবল টুর্নামেন্ট</h1>
+      <p class="intro-text">আসসালামু আলাইকুম, সম্মানিত খেলোয়াড়বৃন্দ ভাই আসছে আগামী: ১০/০১/২০২৭ ইং</p>
+      <div class="badge-group">
+        <div class="badge">এন্ট্রি শেষ সময়: ১০ জানুয়ারির ভিতরে টিম এন্ট্রি করতে হবে</div>
+        <div class="badge-secondary">এন্ট্রি ফি: ১,৫৯৯/- টাকা</div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">সার্বিক পৃষ্ঠপোষকতায়</h2>
+      <div class="card patron-card">
+        <img src="patron.jpg" alt="জনাব কমর উদ্দিন আহমদ কমরু" class="patron-img">
+        <div class="person-name">জনাব কমর উদ্দিন আহমদ কমরু</div>
+        <div class="person-desc">সাবেক চার বারের চেয়ারম্যান, ৪নং জয়চন্ডী ইউনিয়ন</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">পুরস্কারসমূহ</h2>
+      <div class="prizes-grid">
+        <div class="card prize-card">
+          <div class="prize-label">১ম পুরস্কার: ফ্রিজ</div>
+          <img src="prize1.jpg" alt="১ম পুরস্কার: ফ্রিজ" class="prize-img">
+          <div class="donor-box">
+            <img src="donor1.jpg" alt="রুমেন আহমদ" class="donor-img">
+            <div class="donor-tag">পুরস্কার দাতা</div>
+            <div class="prize-donor">কমর উদ্দিন আহমদ কমরু চেয়ারম্যানের ভাতিজা রুমেন আহমদ (সৌদি প্রবাসী)</div>
+          </div>
+        </div>
+        <div class="card prize-card">
+          <div class="prize-label">২য় পুরস্কার: টিভি</div>
+          <img src="prize2.jpg" alt="২য় পুরস্কার: টিভি" class="prize-img">
+          <div class="donor-box">
+            <img src="donor2.jpg" alt="জনাব ছাদিকুর রহমান ছাদিক" class="donor-img">
+            <div class="donor-tag">পুরস্কার দাতা</div>
+            <div class="prize-donor">জনাব ছাদিকুর রহমান ছাদিক, সম্ভাব্য মেম্বার পদপ্রার্থী, ৪নং জয়চন্ডী ইউনিয়ন, ৯নং ওয়ার্ড</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="fee-box">
+        এন্ট্রি ফি: <span>১,৫৯৯/- টাকা</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">খেলার নিয়মাবলি</h2>
+      <div class="rules-box">
+        <ol class="rules-list">
+          <li>১। খেলায় অংশগ্রহণের জন্য এন্ট্রি ফি ১,৫৯৯/- টাকা দিতে হবে।</li>
+          <li>২। প্রতিটি প্রতিযোগী দলে ৪ জন করে খেলোয়াড় খেলতে পারবেন এবং অতিরিক্ত ২ জন।</li>
+          <li>৩। খেলা চলাকালীন অবস্থায় রেফারির সিদ্ধান্ত চূড়ান্ত সিদ্ধান্ত।</li>
+          <li>৪। প্রত্যেক দলকে সাথে করে বল, বুট ও জার্সি আনতে হবে বাধ্যতামূলক।</li>
+          <li>৫। কোনো অভিযোগ থাকলে কমিটি বক্সে ১,০০০ টাকা দিয়ে বরাবর লিখিত আবেদন করতে হবে।</li>
+          <li>৬। কোনো খেলোয়াড় খারাপ আচরণ করলে টিমসহ বহিষ্কার করা হবে।</li>
+          <li>৭। খেলাটি নক-আউট পদ্ধতিতে অনুষ্ঠিত হবে।</li>
+          <li>৮। এক টিমের খেলোয়াড় অন্য টিমে খেলতে পারবে না, টিম হারলেও খেলতে পারবে না।</li>
+          <li>৯। খেলা শুরু হবে রাত ০৮:০০ টায়।</li>
+          <li>১০। খেলা শুরু হওয়ার ৩০ মিনিট পূর্বে মাঠে উপস্থিত হতে হবে।</li>
+          <li>১১। প্রতি ম্যাচে থাকবে ম্যান অব দ্য ম্যাচ।</li>
+          <li>১২। টিম এন্ট্রি করতে ৫০০ টাকা দিয়ে এন্ট্রি করাতে হবে।</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">অনলাইন টিম এন্ট্রি ফর্ম (হোয়াটসঅ্যাপ)</h2>
+      <div class="card">
+        <form id="entryForm">
+          <div class="form-group">
+            <label for="teamName">দলের নাম *</label>
+            <input type="text" id="teamName" required placeholder="আপনার দলের নাম লিখুন">
+          </div>
+          <div class="form-group">
+            <label for="captainName">ক্যাপ্টেনের নাম *</label>
+            <input type="text" id="captainName" required placeholder="ক্যাপ্টেনের পূর্ণ নাম লিখুন">
+          </div>
+          <div class="form-group">
+            <label for="mobileNumber">মোবাইল নম্বর *</label>
+            <input type="tel" id="mobileNumber" required placeholder="01XXXXXXXXX">
+          </div>
+          <div class="players-grid">
+            <div class="form-group">
+              <label for="p1">মূল খেলোয়াড় ১ *</label>
+              <input type="text" id="p1" required placeholder="খেলোয়াড় ১-এর নাম">
+            </div>
+            <div class="form-group">
+              <label for="p2">মূল খেলোয়াড় ২ *</label>
+              <input type="text" id="p2" required placeholder="খেলোয়াড় ২-এর নাম">
+            </div>
+            <div class="form-group">
+              <label for="p3">মূল খেলোয়াড় ৩ *</label>
+              <input type="text" id="p3" required placeholder="খেলোয়াড় ৩-এর নাম">
+            </div>
+            <div class="form-group">
+              <label for="p4">মূল খেলোয়াড় ৪ *</label>
+              <input type="text" id="p4" required placeholder="খেলোয়াড় ৪-এর নাম">
+            </div>
+            <div class="form-group">
+              <label for="sub1">অতিরিক্ত খেলোয়াড় ১</label>
+              <input type="text" id="sub1" placeholder="অতিরিক্ত ১-এর নাম">
+            </div>
+            <div class="form-group">
+              <label for="sub2">অতিরিক্ত খেলোয়াড় ২</label>
+              <input type="text" id="sub2" placeholder="অতিরিক্ত ২-এর নাম">
+            </div>
+          </div>
+          <button type="submit" class="submit-btn">হোয়াটসঅ্যাপে টিম এন্ট্রি পাঠান</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">টিম এন্ট্রি করার জন্য যোগাযোগ</h2>
+      <div class="contacts-list">
+        <div class="contact-item">
+          <div>
+            <div class="contact-name">মোঃ সুলতান আহমদ</div>
+            <div class="contact-phone">01723524859</div>
+          </div>
+          <a href="tel:01723524859" class="call-btn">সরাসরি কল করুন</a>
+        </div>
+        <div class="contact-item">
+          <div>
+            <div class="contact-name">মোঃ রাজু আহমদ</div>
+            <div class="contact-phone">01325228564</div>
+          </div>
+          <a href="tel:01325228564" class="call-btn">সরাসরি কল করুন</a>
+        </div>
+        <div class="contact-item">
+          <div>
+            <div class="contact-name">মোঃ রিয়াদ আহমদ</div>
+            <div class="contact-phone">01986947563</div>
+          </div>
+          <a href="tel:01986947563" class="call-btn">সরাসরি কল করুন</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      আয়োজনে: ইয়াং স্টার ক্লাব, দানাপুর
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('entryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const teamName = document.getElementById('teamName').value.trim();
+      const captainName = document.getElementById('captainName').value.trim();
+      const mobileNumber = document.getElementById('mobileNumber').value.trim();
+      const p1 = document.getElementById('p1').value.trim();
+      const p2 = document.getElementById('p2').value.trim();
+      const p3 = document.getElementById('p3').value.trim();
+      const p4 = document.getElementById('p4').value.trim();
+      const sub1 = document.getElementById('sub1').value.trim() || 'দেওয়া হয়নি';
+      const sub2 = document.getElementById('sub2').value.trim() || 'দেওয়া হয়নি';
+
+      const message =
+        'মরহুম রমজান আলী স্মৃতি স্মরণে ফ্রিজ এন্ড টিভি মিনিবার নাইট ফুটবল টুর্নামেন্ট - টিম এন্ট্রি\n\n' +
+        'দলের নাম: ' + teamName + '\n' +
+        'ক্যাপ্টেন: ' + captainName + '\n' +
+        'মোবাইল: ' + mobileNumber + '\n\n' +
+        'মূল খেলোয়াড় (৪ জন):\n' +
+        '১। ' + p1 + '\n' +
+        '২। ' + p2 + '\n' +
+        '৩। ' + p3 + '\n' +
+        '৪। ' + p4 + '\n\n' +
+        'অতিরিক্ত খেলোয়াড় (২ জন):\n' +
+        '১। ' + sub1 + '\n' +
+        '২। ' + sub2;
+
+     
+const whatsappUrl = 'https://wa.me/8801786037550?text=' + encodeURIComponent(message);
+
+      window.open(whatsappUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
