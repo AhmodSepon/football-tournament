@@ -417,7 +417,7 @@
       <div class="rules-box">
         <ol class="rules-list">
           <li>১। খেলায় অংশগ্রহণের জন্য এন্ট্রি ফি ১,৫৯৯/- টাকা দিতে হবে।</li>
-          <li>২। প্রতিটি প্রতিযোগী দলে ৪ জন করে খেলোয়াড় খেলতে পারবেন এবং অতিরিক্ত ২ জন।</li>
+          <li>২। প্রতিটি প্রতিযোগী দলে ৫ জন করে খেলোয়াড় খেলতে পারবেন এবং অতিরিক্ত ৩ জন।</li>
           <li>৩। খেলা চলাকালীন অবস্থায় রেফারির সিদ্ধান্ত চূড়ান্ত সিদ্ধান্ত।</li>
           <li>৪। প্রত্যেক দলকে সাথে করে বল, বুট ও জার্সি আনতে হবে বাধ্যতামূলক।</li>
           <li>৫। কোনো অভিযোগ থাকলে কমিটি বক্সে ১,০০০ টাকা দিয়ে বরাবর লিখিত আবেদন করতে হবে।</li>
@@ -466,12 +466,20 @@
               <input type="text" id="p4" required placeholder="খেলোয়াড় ৪-এর নাম">
             </div>
             <div class="form-group">
+              <label for="p5">মূল খেলোয়াড় ৫ *</label>
+              <input type="text" id="p5" required placeholder="খেলোয়াড় ৫-এর নাম">
+            </div>
+            <div class="form-group">
               <label for="sub1">অতিরিক্ত খেলোয়াড় ১</label>
               <input type="text" id="sub1" placeholder="অতিরিক্ত ১-এর নাম">
             </div>
             <div class="form-group">
               <label for="sub2">অতিরিক্ত খেলোয়াড় ২</label>
               <input type="text" id="sub2" placeholder="অতিরিক্ত ২-এর নাম">
+            </div>
+            <div class="form-group">
+              <label for="sub3">অতিরিক্ত খেলোয়াড় ৩</label>
+              <input type="text" id="sub3" placeholder="অতিরিক্ত ৩-এর নাম">
             </div>
           </div>
           <button type="submit" class="submit-btn">হোয়াটসঅ্যাপে টিম এন্ট্রি পাঠান</button>
@@ -522,25 +530,28 @@
       const p2 = document.getElementById('p2').value.trim();
       const p3 = document.getElementById('p3').value.trim();
       const p4 = document.getElementById('p4').value.trim();
+      const p5 = document.getElementById('p5').value.trim();
       const sub1 = document.getElementById('sub1').value.trim() || 'দেওয়া হয়নি';
       const sub2 = document.getElementById('sub2').value.trim() || 'দেওয়া হয়নি';
+      const sub3 = document.getElementById('sub3').value.trim() || 'দেওয়া হয়নি';
 
       const message =
         'মরহুম রমজান আলী স্মৃতি স্মরণে ফ্রিজ এন্ড টিভি মিনিবার নাইট ফুটবল টুর্নামেন্ট - টিম এন্ট্রি\n\n' +
         'দলের নাম: ' + teamName + '\n' +
         'ক্যাপ্টেন: ' + captainName + '\n' +
         'মোবাইল: ' + mobileNumber + '\n\n' +
-        'মূল খেলোয়াড় (৪ জন):\n' +
+        'মূল খেলোয়াড় (৫ জন):\n' +
         '১। ' + p1 + '\n' +
         '২। ' + p2 + '\n' +
         '৩। ' + p3 + '\n' +
-        '৪। ' + p4 + '\n\n' +
-        'অতিরিক্ত খেলোয়াড় (২ জন):\n' +
+        '৪। ' + p4 + '\n' +
+        '৫। ' + p5 + '\n\n' +
+        'অতিরিক্ত খেলোয়াড় (৩ জন):\n' +
         '১। ' + sub1 + '\n' +
-        '২। ' + sub2;
+        '২। ' + sub2 + '\n' +
+        '৩। ' + sub3;
 
-     
-const whatsappUrl = 'https://wa.me/8801786037550?text=' + encodeURIComponent(message);
+ const whatsappUrl = 'https://wa./8801786037550?text=' + encodeURIComponent(message);
 
       window.open(whatsappUrl, '_blank');
     });
